@@ -1,4 +1,13 @@
 {
- "aggiornato": null,
- "visti": {}
+ "aggiornato": "2026-12-10T14:33:28.564Z",
+ "visti": {
+  "g3-piazza-tienanmen": {
+   "v": true,
+   "t": 1796912875820
+  },
+  "g3-tienanmen": {
+   "v": false,
+   "t": 1796912581517
+  }
+ }
 }
