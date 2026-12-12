@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T14:34:27.588Z",
+ "aggiornato": "2026-12-12T09:36:38.473Z",
  "visti": {
   "g3-piazza-tienanmen": {
    "v": false,
@@ -8,6 +8,10 @@
   "g3-tienanmen": {
    "v": false,
    "t": 1796912581517
+  },
+  "g5-tempio-del-cielo": {
+   "v": false,
+   "t": 1797068198352
   }
  }
 }
